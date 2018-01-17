@@ -3,8 +3,8 @@
 <hr>
 <p>table of contents:</p>
 <ul>
-<li>Home</li>
-<li>Snippets</li>
-<li>Issues</li>
-<li>Project status</li>
-<li>code</li>
+<li>[Home](https://github.com/dwm0816/skybrook/wiki)</li>
+<li>[Snippets and ref](https://github.com/dwm0816/skybrook/wiki/Snippets-and-reference)</li>
+<li>[Issues](https://github.com/dwm0816/skybrook/issues)</li>
+<li>[Project Status](https://github.com/dwm0816/skybrook/projects/1)</li>
+<li>[Code](https://github.com/dwm0816/skybrook)</li>
